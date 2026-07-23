@@ -62,19 +62,19 @@ export default function Navbar() {
         {/* Logo */}
         <Link
           href="/"
-          className="font-heading text-xl font-semibold text-[var(--foreground)] hover:text-[var(--primary)] transition-colors duration-200"
+          className="font-heading text-xl font-semibold text-[var(--foreground)] hover:text-[var(--primary)] transition-colors duration-200 shrink-0"
         >
           {OWNER_NAME}
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-1" aria-label="Main navigation">
+        <nav className="hidden md:flex items-center gap-0.5 overflow-x-auto" aria-label="Main navigation">
           {navLinks.map((link) => (
             <Link
               key={link.key}
               href={getLinkHref(link.href)}
               onClick={(e) => handleAnchorClick(e, link.href)}
-              className={`relative px-4 py-2 text-sm font-medium rounded-lg transition-all duration-200 group ${
+              className={`relative px-3 py-2 text-sm font-medium rounded-lg transition-all duration-200 whitespace-nowrap group ${
                 isActive(link.href)
                   ? "text-[var(--primary)]"
                   : "text-[var(--muted)] hover:text-[var(--foreground)]"
@@ -93,12 +93,12 @@ export default function Navbar() {
         </nav>
 
         {/* CTA + Mobile Toggle */}
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-3 shrink-0">
           <Link
             href="/contact"
-            className="hidden md:inline-flex items-center px-4 py-2 text-sm font-semibold rounded-lg bg-[var(--primary)] text-white hover:bg-[var(--accent)] transition-all duration-200 shadow-[0_0_20px_rgba(168,85,247,0.3)]"
+            className="hidden md:inline-flex items-center px-4 py-2 text-sm font-semibold rounded-lg bg-[var(--primary)] text-white hover:bg-[var(--accent)] transition-all duration-200 shadow-[0_0_20px_rgba(168,85,247,0.3)] whitespace-nowrap"
           >
-            {t("nav.cta")}
+            {navT["cta"] ?? "Hire Me"}
           </Link>
 
           <button
@@ -119,42 +119,29 @@ export default function Navbar() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.25, ease: "easeOut" }}
-            className="md:hidden overflow-hidden bg-[var(--surface)] border-b border-[var(--border)]"
+            className="md:hidden overflow-hidden bg-[var(--surface)]/95 backdrop-blur-xl border-b border-[var(--border)]"
           >
-            <nav className="px-6 py-4 flex flex-col gap-1" aria-label="Mobile navigation">
-              {navLinks.map((link, i) => (
-                <motion.div
-                  key={link.key}
-                  initial={{ opacity: 0, x: -12 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  transition={{ delay: i * 0.05, duration: 0.2 }}
-                >
-                  <Link
-                    href={getLinkHref(link.href)}
-                    onClick={(e) => handleAnchorClick(e, link.href)}
-                    className={`block px-4 py-3 text-sm font-medium rounded-lg transition-colors duration-200 ${
-                      isActive(link.href)
-                        ? "text-[var(--primary)] bg-[var(--primary)]/10"
-                        : "text-[var(--muted)] hover:text-[var(--foreground)] hover:bg-[var(--border)]"
-                    }`}
-                  >
-                    {navT[link.key] ?? link.label}
-                  </Link>
-                </motion.div>
-              ))}
-              <motion.div
-                initial={{ opacity: 0, x: -12 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ delay: navLinks.length * 0.05, duration: 0.2 }}
-                className="pt-2"
-              >
+            <nav className="max-w-6xl mx-auto px-6 py-4 flex flex-col gap-1" aria-label="Mobile navigation">
+              {navLinks.map((link) => (
                 <Link
-                  href="/contact"
-                  className="block px-4 py-3 text-sm font-semibold rounded-lg bg-[var(--primary)] text-white text-center hover:bg-[var(--accent)] transition-colors duration-200"
+                  key={link.key}
+                  href={getLinkHref(link.href)}
+                  onClick={(e) => handleAnchorClick(e, link.href)}
+                  className={`px-4 py-3 text-sm font-medium rounded-lg transition-all duration-200 ${
+                    isActive(link.href)
+                      ? "text-[var(--primary)] bg-[var(--primary)]/10"
+                      : "text-[var(--muted)] hover:text-[var(--foreground)] hover:bg-[var(--border)]"
+                  }`}
                 >
-                  {t("nav.cta")}
+                  {navT[link.key] ?? link.label}
                 </Link>
-              </motion.div>
+              ))}
+              <Link
+                href="/contact"
+                className="mt-2 px-4 py-3 text-sm font-semibold rounded-lg bg-[var(--primary)] text-white hover:bg-[var(--accent)] transition-all duration-200 text-center"
+              >
+                {navT["cta"] ?? "Hire Me"}
+              </Link>
             </nav>
           </motion.div>
         )}

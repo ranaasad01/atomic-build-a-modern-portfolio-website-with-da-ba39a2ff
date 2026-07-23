@@ -3,6 +3,10 @@
     "home": "Inicio",
     "projects": "Proyectos",
     "about": "Acerca de",
+    "blog": "Blog",
+    "services": "Servicios",
+    "resume": "Currículum",
+    "testimonials": "Testimonios",
     "contact": "Contacto",
     "cta": "Contratarme"
   },
@@ -85,10 +89,10 @@
       "emailPlaceholder": "tu@example.com",
       "errors": {
         "emailInvalid": "Por favor ingresa un correo válido",
-        "emailRequired": "El correo es obligatorio",
-        "messageRequired": "El mensaje es obligatorio",
+        "emailRequired": "El correo es requerido",
+        "messageRequired": "El mensaje es requerido",
         "messageTooShort": "El mensaje debe tener al menos 10 caracteres",
-        "nameRequired": "El nombre es obligatorio",
+        "nameRequired": "El nombre es requerido",
         "subjectRequired": "Por favor selecciona un asunto"
       },
       "heading": "Hablemos",
@@ -96,75 +100,109 @@
       "messagePlaceholder": "Cuéntame sobre tu proyecto...",
       "nameLabel": "Nombre",
       "namePlaceholder": "Tu nombre",
-      "privacy": "Respeto tu privacidad. Tu información solo se utilizará para responder a tu consulta.",
-      "subheading": "Completa el formulario a continuación y te responderé pronto.",
+      "privacy": "Respeto tu privacidad. Tu información solo será utilizada para responder a tu consulta.",
+      "subheading": "Completa el formulario a continuación y me pondré en contacto pronto.",
       "subjectLabel": "Asunto",
       "subjectOptions": {
         "collaboration": "Colaboración",
+        "consulting": "Consultoría",
         "freelance": "Proyecto freelance",
+        "fulltime": "Puesto a tiempo completo",
         "other": "Otro",
         "project": "Consulta de proyecto"
       },
+      "submitLabel": "Enviar mensaje",
+      "successMessage": "¡Mensaje enviado! Me pondré en contacto dentro de 24 horas.",
       "subjectPlaceholder": "¿De qué se trata?",
       "submit": "Enviar mensaje",
       "submitting": "Enviando..."
     },
     "hero": {
-      "eyebrow": "Ponte en contacto",
-      "headline": "Trabajemos juntos",
-      "subtext": "¿Tienes un proyecto en mente? Me encantaría saber de él."
+      "eyebrow": "Contacto",
+      "subtitle": "¿Tienes un proyecto en mente? Hablemos.",
+      "title": "Ponte en contacto",
+      "headline": "Trabajemos Juntos",
+      "subtext": "¿Tienes un proyecto en mente? Ponte en contacto y creemos algo extraordinario."
     },
     "left": {
-      "body": "Siempre estoy abierto a nuevas oportunidades y colaboraciones. Ya sea que tengas una pregunta o simplemente quieras saludar, no dudes en comunicarte.",
-      "headline": "Listo para conectar"
+      "body": "Siempre me interesa conocer sobre nuevos proyectos y oportunidades. Ya sea que tengas una pregunta rápida o un brief completo, estoy aquí para ayudarte.",
+      "headline": "Ponte en Contacto"
     },
     "social": {
-      "heading": "Encuéntrame en línea"
+      "heading": "Conecta"
     },
     "success": {
-      "body": "Gracias por comunicarte. Te responderé lo antes posible.",
+      "body": "Gracias por comunicarte. Te responderé dentro de 24 horas.",
       "sendAnother": "Enviar Otro",
       "title": "Mensaje Enviado"
     }
   },
-  "cta": {
-    "body": "Hagamos realidad tus ideas. Ponte en contacto hoy para discutir tu próximo proyecto.",
-    "button": "Comenzar un Proyecto",
-    "eyebrow": "¿Listo para Comenzar?",
-    "heading": "¿Tienes un Proyecto en Mente?"
-  },
   "projects": {
+    "hero": {
+      "eyebrow": "Trabajo",
+      "title": "Proyectos Seleccionados",
+      "subtitle": "Una selección curada de trabajo que abarca diseño de producto, ingeniería y desarrollo creativo."
+    },
+    "filter": {
+      "all": "Todos"
+    },
     "card": {
       "github": "GitHub",
-      "viewLive": "Sitio en Vivo",
+      "viewLive": "Ver en Vivo",
       "viewProject": "Ver Proyecto"
     },
     "cta": {
-      "button": "Comienza tu Proyecto",
-      "subtitle": "Creemos algo increíble juntos.",
-      "title": "¿Interesado en Trabajar Juntos?"
+      "button": "Inicia Tu Proyecto",
+      "subtitle": "Construyamos algo extraordinario juntos.",
+      "title": "¿Tienes un Proyecto en Mente?"
     },
     "empty": {
-      "subtitle": "Vuelve pronto para ver nuevos trabajos.",
+      "subtitle": "Vuelve pronto para nuevo trabajo.",
       "title": "Sin Proyectos Aún"
     },
-    "eyebrow": "Portafolio",
-    "heading": "Trabajos Destacados",
-    "hero": {
-      "subtitle": "Una selección de proyectos recientes que muestran diseño y desarrollo.",
-      "title": "Mis Proyectos"
-    },
+    "eyebrow": "Trabajo Destacado",
+    "heading": "Proyectos",
     "viewAll": "Ver Todos los Proyectos"
   },
+  "testimonials": {
+    "hero": {
+      "eyebrow": "Testimonios",
+      "title": "Lo Que Dicen",
+      "subtitle": "He tenido el privilegio de trabajar con equipos y fundadores brillantes."
+    },
+    "eyebrow": "Prueba Social",
+    "heading": "Lo Que Dicen los Clientes"
+  },
   "services": {
-    "body": "De la idea al lanzamiento, ofrezco soluciones integrales de diseño y desarrollo adaptadas a tus necesidades.",
-    "cta": "Hablemos",
-    "eyebrow": "Lo Que Hago",
+    "hero": {
+      "eyebrow": "Servicios",
+      "title": "Lo Que Hago",
+      "subtitle": "Desarrollo de producto de extremo a extremo desde la idea hasta el lanzamiento."
+    },
+    "body": "Ofrezco servicios de diseño y desarrollo de extremo a extremo adaptados a tus necesidades. Desde la idea hasta el lanzamiento, seré tu socio en cada paso del camino.",
+    "cta": "Discute Tus Necesidades",
+    "eyebrow": "Lo Que Ofrezco",
     "heading": "Servicios"
   },
-  "testimonials": {
-    "eyebrow": "Prueba Social",
-    "heading": "Lo Que Dice la Gente"
+  "resume": {
+    "hero": {
+      "eyebrow": "Currículum",
+      "title": "Mi Trayectoria",
+      "subtitle": "Un resumen de mi experiencia, educación y habilidades."
+    }
+  },
+  "blog": {
+    "hero": {
+      "eyebrow": "Blog",
+      "title": "Escritura",
+      "subtitle": "Reflexiones sobre diseño, ingeniería y desarrollo de productos."
+    }
+  },
+  "cta": {
+    "heading": "¿Listo para crear algo extraordinario?",
+    "body": "Trabajemos juntos en tu próximo proyecto.",
+    "button": "Ponte en contacto",
+    "eyebrow": "¿Listo para empezar?"
   },
   "featured-projects": [
     {
@@ -259,187 +297,14 @@
     },
     {
       "title": "Cartly",
-      "description": "Headless e-commerce storefront for an independent streetwear label. Achieved a 98 Lighthouse performance score with ISR, image optimisation, and edge-cached product pages.",
+      "description": "Headless e-commerce storefront for an independent streetwear label. Achieved a 98 Lighthouse performance score with ISR, image optimisation, and edge caching.",
       "tags": [
         "Next.js",
-        "Shopify Storefront API",
-        "Framer Motion",
-        "Vercel Edge"
-      ],
-      "category": "E-Commerce"
-    },
-    {
-      "title": "Beacon",
-      "description": "Open-source CLI tool for auditing web accessibility issues across entire sitemaps. Outputs WCAG 2.2 violation reports in JSON, HTML, and Markdown. 1.4k GitHub stars.",
-      "tags": [
-        "Node.js",
-        "Puppeteer",
-        "WCAG 2.2",
-        "CLI",
-        "Open Source"
-      ],
-      "category": "Open Source"
-    },
-    {
-      "title": "Chronicle",
-      "description": "Personal finance tracker with bank-sync via Plaid, smart categorisation using a fine-tuned classifier, and monthly PDF report generation.",
-      "tags": [
-        "React Native",
-        "Expo",
-        "Plaid API",
-        "Python",
-        "FastAPI"
-      ],
-      "category": "Mobile"
-    },
-    {
-      "title": "Wavelength",
-      "description": "Social listening tool that aggregates brand mentions across Reddit, X, and Hacker News. Sentiment scoring, keyword alerts, and weekly digest emails.",
-      "tags": [
-        "Next.js",
-        "Prisma",
-        "Redis",
-        "Sentiment.js",
-        "Resend"
+        "Shopify",
+        "Tailwind CSS",
+        "Vercel"
       ],
       "category": "Full-Stack"
-    },
-    {
-      "title": "Folio CMS",
-      "description": "A lightweight headless CMS built for creative portfolios. Markdown-first, Git-backed, with a live preview editor and one-click Vercel deploy.",
-      "tags": [
-        "SvelteKit",
-        "Unified.js",
-        "SQLite",
-        "Vercel",
-        "Open Source"
-      ],
-      "category": "Open Source"
     }
-  ],
-  "bio": [
-    "Based in San Francisco, CA — open to remote worldwide",
-    "6+ years shipping production-grade web applications",
-    "Passionate about accessibility, performance, and design systems",
-    "Previously at Stripe, Vercel, and two early-stage startups",
-    "Computer Science, B.S. — UC Berkeley, 2017"
-  ],
-  "skills": [
-    {
-      "category": "Frontend",
-      "items": "React, Next.js 14, TypeScript, Tailwind CSS, Framer Motion"
-    },
-    {
-      "category": "Backend",
-      "items": "Node.js, Go, PostgreSQL, Prisma, Redis, REST & GraphQL APIs"
-    },
-    {
-      "category": "Infrastructure",
-      "items": "Vercel, AWS (EC2, S3, Lambda), Docker, GitHub Actions CI/CD"
-    },
-    {
-      "category": "Design & Prototyping",
-      "items": "Figma, Adobe Illustrator, Storybook, design systems"
-    },
-    {
-      "category": "Testing & Quality",
-      "items": "Vitest, Playwright, Cypress, Lighthouse, Web Vitals"
-    },
-    {
-      "category": "Soft Skills",
-      "items": "Technical writing, cross-functional collaboration, code review, mentorship"
-    }
-  ],
-  "experience": [
-    {
-      "date": "2022–Present",
-      "title": "Senior Full-Stack Engineer",
-      "company": "Vercel",
-      "description": "Led the developer experience team in redesigning the dashboard's deployment pipeline UI, reducing time-to-first-deploy by 40%. Architected a new real-time log streaming feature used by 200k+ developers daily.",
-      "isEducation": false
-    },
-    {
-      "date": "2019–2022",
-      "title": "Software Engineer",
-      "company": "Stripe",
-      "description": "Built and maintained critical frontend infrastructure for Stripe's merchant-facing dashboard. Owned the migration of the billing portal from a legacy Rails view to a React/TypeScript SPA, improving load time by 60%.",
-      "isEducation": false
-    },
-    {
-      "date": "2018–2019",
-      "title": "Frontend Developer",
-      "company": "Luma Labs (YC W18)",
-      "description": "First engineering hire at an early-stage event-tech startup. Designed and built the entire consumer-facing web app from scratch using React and GraphQL, helping the team close a $3M seed round.",
-      "isEducation": false
-    },
-    {
-      "date": "2017–2018",
-      "title": "Junior Developer",
-      "company": "Accenture Interactive",
-      "description": "Delivered responsive marketing sites and e-commerce storefronts for Fortune 500 clients. Gained foundational experience in agile workflows, accessibility standards, and cross-browser compatibility.",
-      "isEducation": false
-    },
-    {
-      "date": "2017",
-      "title": "B.S. Computer Science",
-      "company": "University of California, Berkeley",
-      "description": "Graduated with honors. Senior thesis on adaptive UI rendering for low-bandwidth environments. Teaching assistant for CS 61B (Data Structures).",
-      "isEducation": true
-    }
-  ],
-  "contact-form": [
-    {
-      "field": "Name",
-      "placeholder": "Your full name so I know who I'm talking to"
-    },
-    {
-      "field": "Email",
-      "placeholder": "A reply address where I can reach you"
-    },
-    {
-      "field": "Subject",
-      "placeholder": "e.g. Freelance project inquiry or Job opportunity"
-    },
-    {
-      "field": "Message",
-      "placeholder": "Tell me about your project, timeline, budget, or anything else relevant — the more context, the better"
-    }
-  ],
-  "social-links": [
-    {
-      "platform": "GitHub",
-      "handle": "github.com/alexjohnson",
-      "url": "https://github.com/alexjohnson",
-      "description": "Browse my open-source work, side projects, and code contributions"
-    },
-    {
-      "platform": "LinkedIn",
-      "handle": "linkedin.com/in/alexjohnson",
-      "url": "https://linkedin.com/in/alexjohnson",
-      "description": "Professional background, recommendations, and career updates"
-    },
-    {
-      "platform": "Twitter / X",
-      "handle": "@alexjohnsondev",
-      "url": "https://twitter.com/alexjohnsondev",
-      "description": "Thoughts on design, development, and the occasional hot take"
-    },
-    {
-      "platform": "Dribbble",
-      "handle": "dribbble.com/alexjohnson",
-      "url": "https://dribbble.com/alexjohnson",
-      "description": "Visual explorations, UI concepts, and design process shots"
-    },
-    {
-      "platform": "Read.cv",
-      "handle": "read.cv/alexjohnson",
-      "url": "https://read.cv/alexjohnson",
-      "description": "A curated look at my experience, values, and the work I'm proud of"
-    }
-  ],
-  "footer-cta": [
-    "Available for freelance — Taking on select client projects starting Q3 2025",
-    "Open to full-time roles — Interested in senior and lead positions at product-driven teams",
-    "Collaboration-friendly — Always happy to connect with fellow designers and developers"
   ]
 }
